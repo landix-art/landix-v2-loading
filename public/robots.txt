@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /templates/demo/
+Disallow: /get-template
+Disallow: /cdn-cgi/l/email-protection 
+
+# Specify the location of the sitemap
+Sitemap: https://www.landix.art/sitemap.xml
